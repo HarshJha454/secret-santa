@@ -1,0 +1,33 @@
+SECRET SANTA - THREE INDEPENDENT HINTS
+
+hint-1: green, with your happiness quote.
+hint-2: blue, with clearly labeled content placeholders.
+hint-3: purple, with clearly labeled content placeholders.
+
+Each folder contains its own index.html, styles.css and script.js.
+You can edit or host a folder independently; there are no shared dependencies.
+Open its index.html directly in a browser. No installation or build is needed.
+The root index.html opens hint 1.
+
+CUSTOMIZE
+At the top of each folder's script.js, edit HINT.clue (terminal text) and
+HINT.quote (gift text). Use \n for a new line or \n\n for a blank line.
+Setting a nonempty quote automatically hides the preview placeholder note.
+Keep executable lowercase; it is also a supported terminal command.
+Edit index.html for headings and styles.css for that page's colors.
+
+HOST LATER
+Upload the root index.html and the hint folders to any static web host.
+Paths are relative, so a repository subpath such as GitHub Pages works.
+Your three QR codes can point to:
+  <site>/hint-1/
+  <site>/hint-2/
+  <site>/hint-3/
+Or host each folder on its own and use its individual URL.
+
+BEFORE SHARING
+Replace the clue and quote placeholders in hints 2 and 3.
+The pages intentionally have no links to the other hints.
+This is not access control: published folders and frontend source are public.
+To prevent early discovery, do not publish later hints until you release them.
+No commits, hosting setup, email sending or QR generation is included.

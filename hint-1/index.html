@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b100e">
+  <title>Hint 01 - A little mystery | Secret Santa</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <a class="brand" href="./index.html" aria-label="Restart this hint"><span class="brand-icon" aria-hidden="true">&gt;_</span> santa<span class="muted">.local</span></a>
+      <span class="connection"><span class="status-dot"></span> anonymous connection</span>
+    </header>
+
+    <main>
+      <div class="eyebrow"><span class="tiny-star" aria-hidden="true">✳</span> A LITTLE MYSTERY, JUST FOR YOU</div>
+      <h1>Good things come<br>in <span>secret packages.</span></h1>
+      <p class="intro">Someone you know is sending a little joy your way.<br> Your first clue is one command away.</p>
+
+      <section class="terminal" aria-labelledby="terminal-title">
+        <div class="titlebar">
+          <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h2 id="terminal-title">guest@santa.local: ~/the-first-hint</h2>
+          <span class="shell-label">bash</span>
+        </div>
+        <div class="terminal-body">
+          <div class="boot"><span class="accent">[ OK ]</span> Secure connection to the North Pole established.</div>
+          <div class="boot muted">Identity hidden. Good intentions loaded.</div>
+          <div class="terminal-banner" aria-hidden="true"><span>&gt;_</span> SECRET SANTA <small>v.01</small></div>
+          <p class="welcome">Hello, curious human<span class="accent">.</span></p>
+          <p class="terminal-copy">No debugging today. Just a small mystery.<br>Let's start with the question on your mind.</p>
+          <p class="suggestion">Type <button type="button" class="inline-command" data-command="who am I">who am I</button> and press Enter <span aria-hidden="true">↵</span></p>
+          <div id="output" class="output" role="log" aria-label="Terminal output" aria-live="polite" aria-relevant="additions" tabindex="0"></div>
+          <form id="command-form" class="command-line" autocomplete="off">
+            <label for="command"><span class="prompt-user">guest</span><span class="muted">@santa</span><span class="accent">:~$</span><span class="sr-only"> Terminal command</span></label>
+            <input id="command" name="command" type="text" maxlength="160" placeholder="who am I" spellcheck="false" autocapitalize="none" enterkeyhint="send" aria-describedby="command-help">
+            <button class="enter-button" type="submit" aria-label="Run command">↵</button>
+          </form>
+          <div class="terminal-bottom" id="command-help"><span><span class="accent">●</span> ready for a little magic</span><button type="button" data-command="help">help <span aria-hidden="true">?</span></button></div>
+        </div>
+      </section>
+
+      <section class="gift-section" aria-labelledby="gift-title">
+        <div class="gift-copy"><span class="section-label">ONE SMALL SURPRISE</span><h2 id="gift-title">Psst. This one's for you.</h2><p>You don't have to wait for December 25.</p></div>
+        <button id="gift-button" class="gift-button" type="button" aria-expanded="false" aria-controls="gift-reveal">
+          <span class="gift-art" aria-hidden="true">
+            <svg viewBox="0 0 80 80" fill="none"><path class="bow" d="M40 27C18 27 16 10 25 11c9 0 15 16 15 16Zm0 0c22 0 24-17 15-16-9 0-15 16-15 16Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path class="gift-box" d="M17 36h46v33H17z" stroke="currentColor" stroke-width="2"/><path class="gift-lid" d="M13 27h54v13H13z" stroke="currentColor" stroke-width="2"/><path d="M35 28h10v40H35z" fill="currentColor"/><path d="M8 15v6m-3-3h6M69 48v8m-4-4h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <span id="gift-button-label">Click to unwrap <span aria-hidden="true">↗</span></span>
+        </button>
+      </section>
+
+      <section id="gift-reveal" class="gift-reveal" aria-labelledby="reveal-title" hidden>
+        <span id="reveal-status" class="section-label">HAPPINESS.EXE / SUCCESSFULLY OPENED</span>
+        <h2 id="reveal-title" tabindex="-1">A little happiness, unwrapped.</h2>
+        <!-- Edit the quote in this folder's script.js. -->
+        <blockquote id="hint-quote">Your happiness quote goes here.</blockquote>
+        <p class="placeholder-note">Preview placeholder · Your chosen quote will appear here.</p>
+        <div class="reveal-footer"><span>Keep this feeling in mind. It's your first hint.</span><span aria-hidden="true">:)</span></div>
+      </section>
+      <noscript><p class="noscript">Please enable JavaScript to use the terminal and unwrap your gift.</p></noscript>
+
+      <footer class="footer"><span>Made of secrets &amp; good intentions.</span><div class="hint-progress" aria-label="Hint 1 of 3"><span class="current">01</span><span class="progress-line"></span><span>02</span><span class="progress-line"></span><span>03</span></div><span>HINT 01 / 03</span></footer>
+    </main>
+  </div>
+</body>
+</html>
